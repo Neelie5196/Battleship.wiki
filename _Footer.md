@@ -1,1 +1,1 @@
-footer
+Done by Lab1_Team02 | Eileen Kho | Lim Sze San | Ting Lee Ting | Ian Jasper Philip
