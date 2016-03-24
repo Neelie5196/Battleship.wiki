@@ -9,3 +9,17 @@ The game is played on four grids, two for each player. The grids are typically s
 Before play begins, each player secretly arranges their ships on their primary grid. Each ship occupies a number of consecutive squares on the grid, arranged either horizontally or vertically. The number of squares for each ship is determined by the type of the ship. The ships cannot overlap. The types and numbers of ships allowed are the same for each player. These may vary depending on the rules.
 </p>
 ![](wiki/images/board.png)
+
+
+
+**Asset of Lab1Team02 Battleship game**
+
+
+* fonts ( different font size are used to make the game more attractive and clearly shown the parts of the game; such as title, player's score, player's turn and result of the game )
+* images ( for effect purpose )
+* sound ( for effect purpose )
+* tracking grid( typically square set as background of the game, it is used for player to arranges ships and records the shots by the opponent )
+* red peg & grey peg( red peg will appear if a "hit" is mark on primary grid;  grey peg will appear if misses are depicted )
+
+
+
