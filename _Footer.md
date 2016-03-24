@@ -1,1 +1,1 @@
-![](http://allcartooncharacters.com/wp-content/uploads/2014/10/Garfield.jpg)
+footer
