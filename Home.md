@@ -17,4 +17,4 @@ Before play begins, each player secretly arranges their ships on their primary g
 </td>
 </tr>
 </table>
-
+![](wiki/images/board.png)
