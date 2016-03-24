@@ -1,1 +1,1 @@
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiqiYjJqtjLAhWScY4KHXwEC7YQjRwIBw&url=http%3A%2F%2Fallcartooncharacters.com%2Finspector-gadget-animated-television-series%2F&bvm=bv.117604692,d.c2E&psig=AFQjCNF0nB04E6-A9OHYlMHJRVazq1i6fw&ust=1458874874354411)
+http://allcartooncharacters.com/wp-content/uploads/2014/10/Garfield.jpg
