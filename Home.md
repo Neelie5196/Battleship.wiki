@@ -1,3 +1,3 @@
-<h1>Lab1Team02</h1>
+<h1>Lab1Team02's Battleship</h1>
 
 
