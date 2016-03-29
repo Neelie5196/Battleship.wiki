@@ -28,7 +28,7 @@ When either player clicked on the grid where a ship is, it is marked with an exp
 ![](wiki/images/Gameplay4.PNG)
 
 When the player makes a move, a green box pops out above the game indicating whether the player missed or not.
-![](wiki/images/indicator.PNG)
+![](images/wiki/indicator.PNG)
 
 When the player wins, a window pops out and ends the game. The player can choose whether to play another game or head back to game lobby.
 ![](wiki/images/Gameplay5.PNG)
