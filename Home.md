@@ -12,29 +12,29 @@ Before play begins, each player secretly arranges their ships on their primary g
 ***
 
 <h2>Game Screens and Flow</h2>
-The page first welcomes the players.
+<p>The page first welcomes the players.</p>
 ![](wiki/images/Startscreen.PNG)
 
-When entered, players gets to choose the game modes or join other ongoing games.
+<p>When entered, players gets to choose the game modes or join other ongoing games.</p>
 ![](wiki/images/Menu.PNG)
 
-The blue board on the left is the enemy's board which the player needs to guess where the enemy's ships are. The blue board on the right with ships is the player's board. The enemy has to guess where the player's ships are.
+<p>The blue board on the left is the enemy's board which the player needs to guess where the enemy's ships are. The blue board on the right with ships is the player's board. The enemy has to guess where the player's ships are.</p>
 ![](wiki/images/Gameplay2.PNG)
 
-Before the game starts, players are required to place their ships on the board. Players can choose to place the ships at their own will or let the machine randomly generate the position of their ships.
+<p>Before the game starts, players are required to place their ships on the board. Players can choose to place the ships at their own will or let the machine randomly generate the position of their ships.</p>
 ![](wiki/images/Gameplay1.PNG)
-Once done, players can click ready to start.
+<p>Once done, players can click ready to start.</p>
 
 ***
 
 <h2>User Interface</h2>
-When either player clicked on the grid where a ship is, it is marked with an explode icon, else, a cross.
+<p>When either player clicked on the grid where a ship is, it is marked with an explode icon, else, a cross.</p>
 ![](wiki/images/Gameplay4.PNG)
 
-When the player makes a move, a green box pops out above the game indicating whether the player missed or not.
+<p>When the player makes a move, a green box pops out above the game indicating whether the player missed or not.</p>
 ![](wiki/images/Indicator.PNG)
 
-When the player wins, a window pops out and ends the game. The player can choose whether to play another game or head back to game lobby.
+<p>When the player wins, a window pops out and ends the game. The player can choose whether to play another game or head back to game lobby.</p>
 ![](wiki/images/Gameplay5.PNG)
 
 ***
