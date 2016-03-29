@@ -19,15 +19,19 @@ When entered, players gets to choose the game modes or join other ongoing games.
 The blue board on the left is the enemy's board which the player needs to guess where the enemy's ships are. The blue board on the right with ships is the player's board. The enemy has to guess where the player's ships are.
 ![](wiki/images/Gameplay2.PNG)
 
-<h2>User Interface</h2>
 Before the game starts, players are required to place their ships on the board. Players can choose to place the ships at their own will or let the machine randomly generate the position of their ships.
 ![](wiki/images/Gameplay1.PNG)
 Once done, players can click ready to start.
 
+<h2>User Interface</h2>
 When either player clicked on the grid where a ship is, it is marked with an explode icon, else, a cross.
-![](wiki/images/Gameplay3.PNG)
+![](wiki/images/Gameplay4.PNG)
 
+When the player makes a move, a green box pops out above the game indicating whether the player missed or not.
+![](wiki/images/indicator.PNG)
 
+When the player wins, a window pops out and ends the game. The player can choose whether to play another game or head back to game lobby.
+![](wiki/images/Gameplay5.PNG)
 
 <h2>Asset of Lab1Team02 Battleship game</h2>
 <ul>
