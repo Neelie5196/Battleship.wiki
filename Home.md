@@ -11,8 +11,10 @@ Before play begins, each player secretly arranges their ships on their primary g
 
 <h2>Game Screens and Flow</h2>
 The page first welcomes the players.
+![](wiki/images/Startscreen.PNG)
 
 When entered, players gets to choose the game modes or join other ongoing games.
+![](wiki/images/Menu.PNG)
 
 The blue board on the left is the enemy's board which the player needs to guess where the enemy's ships are. The blue board on the right with ships is the player's board. The enemy has to guess where the player's ships are.
 ![](wiki/images/Gameplay2.PNG)
