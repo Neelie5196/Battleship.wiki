@@ -3,11 +3,29 @@
 <p>Battleship is a guessing game for two players. It is known worldwide as a pencil and paper game which dates from World War I. It was published by various companies as a pad-and-pencil game in the 1930s, and was released as a plastic board game by Milton Bradley in 1967.
 </p>
 <p>
-The game is played on four grids, two for each player. The grids are typically square – usually 10×10 – and the individual squares in the grid are identified by letter and number. On one grid the player arranges ships and records the shots by the opponent. On the other grid the player records his/her own shots.
+The game is played on grids, two for each player. The grids are typically square – usually 10×10 – and the individual squares in the grid are identified by letter and number. On one grid the player arranges ships and records the shots by the opponent. On the other grid the player records his/her own shots.
 </p>
 <p>
 Before play begins, each player secretly arranges their ships on their primary grid. Each ship occupies a number of consecutive squares on the grid, arranged either horizontally or vertically. The number of squares for each ship is determined by the type of the ship. The ships cannot overlap. The types and numbers of ships allowed are the same for each player. These may vary depending on the rules.
 </p>
+
+<h2>Game Screens and Flow</h2>
+The page first welcomes the players.
+
+When entered, players gets to choose the game modes or join other ongoing games.
+
+The blue board on the left is the enemy's board which the player needs to guess where the enemy's ships are. The blue board on the right with ships is the player's board. The enemy has to guess where the player's ships are.
+![](wiki/images/Gameplay2.PNG)
+
+<h2>User Interface</h2>
+Before the game starts, players are required to place their ships on the board. Players can choose to place the ships at their own will or let the machine randomly generate the position of their ships.
+![](wiki/images/Gameplay1.PNG)
+Once done, players can click ready to start.
+
+When either player clicked on the grid where a ship is, it is marked with an explode icon, else, a cross.
+![](wiki/images/Gameplay3.PNG)
+
+
 
 <h2>Asset of Lab1Team02 Battleship game</h2>
 <ul>
