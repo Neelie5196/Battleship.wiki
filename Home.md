@@ -9,6 +9,8 @@ The game is played on grids, two for each player. The grids are typically square
 Before play begins, each player secretly arranges their ships on their primary grid. Each ship occupies a number of consecutive squares on the grid, arranged either horizontally or vertically. The number of squares for each ship is determined by the type of the ship. The ships cannot overlap. The types and numbers of ships allowed are the same for each player. These may vary depending on the rules.
 </p>
 
+***
+
 <h2>Game Screens and Flow</h2>
 The page first welcomes the players.
 ![](wiki/images/Startscreen.PNG)
@@ -23,6 +25,8 @@ Before the game starts, players are required to place their ships on the board. 
 ![](wiki/images/Gameplay1.PNG)
 Once done, players can click ready to start.
 
+***
+
 <h2>User Interface</h2>
 When either player clicked on the grid where a ship is, it is marked with an explode icon, else, a cross.
 ![](wiki/images/Gameplay4.PNG)
@@ -33,6 +37,8 @@ When the player makes a move, a green box pops out above the game indicating whe
 When the player wins, a window pops out and ends the game. The player can choose whether to play another game or head back to game lobby.
 ![](wiki/images/Gameplay5.PNG)
 
+***
+
 <h2>Asset of Lab1Team02 Battleship game</h2>
 <ul>
 <li>fonts ( different font size are used to make the game more attractive and clearly shown the parts of the game; such as title, player's score, player's turn and result of the game )</li>
@@ -42,6 +48,7 @@ When the player wins, a window pops out and ends the game. The player can choose
 <li>red peg & grey peg( red peg will appear if a "hit" is mark on primary grid; grey peg will appear if misses are depicted )</li>
 </ul>
 
+***
 
 # **Battleship Gameplay**
 
