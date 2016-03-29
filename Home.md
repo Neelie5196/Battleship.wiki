@@ -17,3 +17,47 @@ Before play begins, each player secretly arranges their ships on their primary g
 <li>tracking grid( typically square set as background of the game, it is used for player to arranges ships and records the shots by the opponent )</li>
 <li>red peg & grey peg( red peg will appear if a "hit" is mark on primary grid; grey peg will appear if misses are depicted )</li>
 </ul>
+
+
+# **Battleship Gameplay**
+
+The Goal is to sink all of your opponent's ships by correctly guessing their location.
+
+**Type of Battleship**
+
+*Destroyer: The two-holed ship*
+
+*Submarine: Three-holed vessel*
+
+*Cruiser: Three-holed vessel*
+
+*Battleship: Four-holed vessel*
+
+*Carrier: Five-holed vessel (the largest in your fleet)*
+
+**Preparing for Battle**
+
+Set your ship horizontal or vertical position within the grid as show below.
+
+![](http://www.battleshiponline.org/uartwork/battleship_game.png)
+* The ships can be placed horizontal or vertical position anywhere within the grid
+* No part of the ship can be out of the grid, nor can they overlap in any position with another ship. 
+* They can be next to each other, as long as their grid positions do not overlap.
+* You may not place ships diagonally within the grid.
+* Ship placement is permanent and cannot be changed once the game has started.
+
+**Gameplay**
+
+Choose which player to go first. The first player may choose the grid to example "B8" it may "hit" or a "miss". Hits occur when the called shot hits any part of an enemy ship vessel. A miss occurs when the shot misses all enemy ship vessels.
+
+* If a ship vessel was hit, the defending player must also name the ship vessel that was hit –“Hit. Submarine.”
+* Track your hits and misses on your target grid, using "red peg" mark for hits and "grey peg" for misses.
+* If your vessel is hit, track the hit by placing a red peg in the hole corresponding to the shot.
+* A ship has been sunk when all of it’s holes have been filled with red hit pegs. The owner of the ship must announce 
+* when a ship has been sunk (“You sunk my Battleship!”).
+
+After a hit or miss has been determined, play passes to the other player who then calls their shot in the same manner.
+
+**Winning Battleship**
+
+The first player to sink all of the enemy fleet (battleship) wins the game.
