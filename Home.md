@@ -92,5 +92,5 @@ The first player to sink all of the enemy fleet (battleship) wins the game.
 <li>tracking grid( typically square set as background of the game, it is used for player to arranges ships and records the shots by the opponent )</li>
 <li>red peg & grey peg( red peg will appear if a "hit" is mark on primary grid; grey peg will appear if misses are depicted )</li>
 </ul>
-<p>![](wiki/images/lol.PNG)</p>
+![](wiki/images/lol.PNG)
 ***
