@@ -10,8 +10,12 @@ Before play begins, each player secretly arranges their ships on their primary g
 </p>
 
 <h2>Game screens and flow</h2>
-Before the game starts, players are required to place their ships on the board.
+Before the game starts, players are required to place their ships on the board. Players can choose to place the ships at their own will or let the machine randomly generate the position of their ships.
 ![](wiki/images/Gameplay1.PNG)
+Once done, players can click ready to start.
+
+Below is the snippet of the beginning of the game.
+![](wiki/images/Gameplay2.PNG)
 
 <h2>Asset of Lab1Team02 Battleship game</h2>
 <ul>
