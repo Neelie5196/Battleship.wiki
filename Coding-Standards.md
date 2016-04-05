@@ -6,9 +6,9 @@
 	<p>According to the Ada coding standard in 2005,Programmers should include comments whenever it is difficult to understand the code without the comments.</p>
 	
 	Block comments:
-	<code>/* blah blah blah
-	*
-	*
+	<code>/* blah blah blah<br/>
+	*<br/>
+	*</br/>
 	*/</code><br />
 
 	Single line comments:
@@ -16,9 +16,9 @@
 	
 	Documentation comments:
 	<code>
-	///blah
-	///blah
-	///blah
+	///blah<br/>
+	///blah<br/>
+	///blah<br/>
 	</code>
 
 	<li>Declarations</li>
