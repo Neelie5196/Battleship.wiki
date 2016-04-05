@@ -94,7 +94,9 @@ The first player to sink all of the enemy fleet (battleship) wins the game.
 </ul>
 ![](wiki/images/lol.PNG)
 ***
-<p>Table below list the file contain in Battleship file</p>
+
+<h2>Files in BattleShip</h2>
+<p>Table below list the file contain in Battleship</p>
 <table>
 <tr>
 <th>lib</th>
