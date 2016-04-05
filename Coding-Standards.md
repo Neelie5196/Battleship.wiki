@@ -7,10 +7,10 @@
 	
 	<p>
 	Block comments:<br/>
-	<code>/* blah blah blah<br/>
-	*<br/>
-	*</br/>
-	*/</code><br />
+	<code>/* blah</code><br/>
+	<code>* blah</code><br/>
+	<code>* blah</code><br/>
+	<code>*/</code>
 	</p>
 
 	<p>
@@ -20,11 +20,9 @@
 	
 	<p>
 	Documentation comments:<br/>
-	<code>
-	///blah<br/>
-	///blah<br/>
-	///blah<br/>
-	</code>
+	<code>///blah</code><br/>
+	<code>///blah</code><br/>
+	<code>///blah</code>
 	<p>
 
 	<li>Declarations</li>
@@ -42,17 +40,15 @@
 	</p>
 
 	<p>
-	<code>
-	class MySample : MyClass, MyInterface<br/>
+	<code>class MySample : MyClass, MyInterface</code><br/>
 	<br/>
-	public MySample(int myInt)<br/>
-	{<br/>
-		this.myInt = myInt;<br/>
-	}<br/>
+	<code>public MySample(int myInt)</code><br/>
+	<code>{</code><br/>
+		<code>this.myInt = myInt;</code><br/>
+	<code>}</code><br/>
 	<br/>
-	void EmptyMethod()<br/>
-	{<br/>
-	}<br/>
-	</code>
+	<code>void EmptyMethod()</code><br/>
+	<code>{</code><br/>
+	<code>}</code>
 	</p>
 </ol>
