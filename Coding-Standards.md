@@ -28,7 +28,14 @@
 	<p>
 
 	<li>Declarations</li>
-	<p>One declaration per line is recommended.</p>
+	<p>One declaration per line.</p>
+	<p>
 	<code>int level; // indentation level</code><br />
 	<code>int size; // size of table</code>
+	</p>
+	
+	<p>Class and Interface Declarations</p>
+	* no space between a method name and the parenthesis "(" stating its parameter list.
+	* Opening brace "{" appears in the next line after the declaration statement.
+	* Closing brace"}" starts a line by itself indented to math its corresponding opening brace.
 </ol>
