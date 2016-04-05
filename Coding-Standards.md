@@ -34,11 +34,10 @@
 	<code>int size; // size of table</code>
 	</p>
 	
-	<p>Class and Interface Declarations
+	Class and Interface Declarations<br/>
 	<ul>
 	<li>no space between a method name and the parenthesis "(" stating its parameter list.</li>
 	<li>Opening brace "{" appears in the next line after the declaration statement.</li>
 	<li>Closing brace"}" starts a line by itself indented to math its corresponding opening brace.</li>
 	</ul>
-	</p>
 </ol>
