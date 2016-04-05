@@ -1,8 +1,8 @@
 <h1>Coding Standards</h1>
 <ol>
 	<li>Indentation
-		<p>Don't use spaces for indentation - use tabs!<br/>
-		<p>if (g < 17 && h < 22 || i < 60) { return true; } else {System.out.println (“incorrect”) ; return false; } </p>
+		<p>Don't use spaces for indentation - use tabs!</p>
+		<code>if (g < 17 && h < 22 || i < 60) { return true; } else {System.out.println (“incorrect”) ; return false; } </code>
 		<code>if (g < 17 && h < 22 ||  i < 60) 
 			{
  				return true; 
