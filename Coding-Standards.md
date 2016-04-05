@@ -2,7 +2,7 @@
 <ol>
 	<li>Indentation
 		<p>Don't use spaces for indentation - use tabs!<br/>
-		<code>if (g < 17 && h < 22 || i < 60) { return true; } else {System.out.println (“incorrect”) ; return false; } </code>
+		<p>if (g < 17 && h < 22 || i < 60) { return true; } else {System.out.println (“incorrect”) ; return false; } </p>
 		<code>if (g < 17 && h < 22 ||  i < 60) 
 			{
  				return true; 
