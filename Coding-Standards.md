@@ -2,8 +2,8 @@
 <ol>
 	<li>Indentation
 		<p>Don't use spaces for indentation - use tabs!</p>
-		<code>if (g < 17 && h < 22 || i < 60) { return true; } else {System.out.println (“incorrect”) ; return false; } </code>
-		<code>if (g < 17 && h < 22 ||  i < 60) 
+		if (g < 17 && h < 22 || i < 60) { return true; } else {System.out.println (“incorrect”) ; return false; } 
+		if (g < 17 && h < 22 ||  i < 60) 
 			{
  				return true; 
 			}
@@ -12,13 +12,11 @@
 				System.out.println(“incorrect”);
 	
 				return false; 
-			} 
-		</code>
-		</p>		
+			} 		
 	</li>
 	<li>Comments
 		<p>According to the Ada coding standard in 2005,Programmers should include comments whenever it is difficult to understand the code without the comments.</p>
-		<code>/* blah blah blah */</code>
+		<code>/* blah blah blah */</code><br />
 		<code>// blah blah blah</code>
 	</li>
 	<li>Declarations
