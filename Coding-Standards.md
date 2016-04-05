@@ -51,4 +51,17 @@
 	<code>{</code><br/>
 	<code>}</code>
 	</p>
+
+	<li>Naming Conventions</li>
+	<p>
+	Use Pascal casing for class, method, interface, enum, property and event names<br/>
+	* Capitalize first character of each word<br/>
+	<code>ClassName</code>
+	</p>
+
+	<p>
+	Use Camel Casing for variable, parameter, field names.<br/>
+	* Capitalize the first character of each word except the first one.<br/>
+	<code>varName</code><br/>
+	<p>
 </ol>
