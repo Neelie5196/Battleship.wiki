@@ -4,9 +4,21 @@
 	<p>Don't use spaces for indentation - use tabs!</p>
 	<li>Comments</li>
 	<p>According to the Ada coding standard in 2005,Programmers should include comments whenever it is difficult to understand the code without the comments.</p>
-	<code>/* blah blah blah */</code><br />
-	<code>// blah blah blah</code>
 	
+	Block comments:
+	/* blah blah blah
+	*
+	*
+	*/</code><br />
+
+	Single line comments:
+	// blah blah blah
+	
+	Documentation comments:
+	///blah
+	///blah
+	///blah
+
 	<li>Declarations</li>
 	<p>One declaration per line is recommended.</p>
 	<code>int level; // indentation level</code><br />
