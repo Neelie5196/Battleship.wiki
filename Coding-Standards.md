@@ -5,21 +5,27 @@
 	<li>Comments</li>
 	<p>According to the Ada coding standard in 2005,Programmers should include comments whenever it is difficult to understand the code without the comments.</p>
 	
-	Block comments:
+	<p>
+	Block comments:<br/>
 	<code>/* blah blah blah<br/>
 	*<br/>
 	*</br/>
 	*/</code><br />
+	</p>
 
-	Single line comments:
-	<code>// blah blah blah</code><br/>
+	<p>
+	Single line comments:<br/>
+	<code>// blah blah blah</code>
+	</p>
 	
-	Documentation comments:
+	<p>
+	Documentation comments:<br/>
 	<code>
 	///blah<br/>
 	///blah<br/>
 	///blah<br/>
 	</code>
+	<p>
 
 	<li>Declarations</li>
 	<p>One declaration per line is recommended.</p>
