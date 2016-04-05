@@ -40,4 +40,19 @@
 	- Opening brace "{" appears in the next line after the declaration statement.<br/>
 	- Closing brace"}" starts a line by itself indented to math its corresponding opening brace.<br/>
 	</p>
+
+	<p>
+	<code>
+	class MySample : MyClass, MyInterface<br/>
+	<br/>
+	public MySample(int myInt)<br/>
+	{<br/>
+		this.myInt = myInt;<br/>
+	}<br/>
+	<br/>
+	void EmptyMethod()<br/>
+	{<br/>
+	}<br/>
+	</code>
+	</p>
 </ol>
