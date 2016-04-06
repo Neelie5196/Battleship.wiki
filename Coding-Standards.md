@@ -2,6 +2,18 @@
 <ol>
 	<li>Indentation</li>
 	<p>Don't use spaces for indentation - use tabs!</p>
+<p>
+            <code>if (...) { return true; } else {...) ; return false; } </code></p>
+        <pre>if (...) 
+{
+    return true; 
+}
+else 
+{ 
+    ...;
+    return false; 
+} 
+		</pre>
 	<li>Comments</li>
 	<p>According to the Ada coding standard in 2005,Programmers should include comments whenever it is difficult to understand the code without the comments.</p>
 	
