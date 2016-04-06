@@ -3,7 +3,7 @@
 	<li>Indentation</li>
 	<p>Don't use spaces for indentation - use tabs!</p>
         <p><strong>Bad Example</strong</p>
-        <p><code>if (...) { return true; } else {...) ; return false; } </code></p>
+        <p><code>if (...) { return true; } else {...; return false; } </code></p>
         <p><strong>Good Example</strong</p>
         <pre>if (...) 
 {
